@@ -10,17 +10,17 @@ microservice. This microservice relies on another microservice, the backend Expr
 repository.
 
 ## Step 2:
-Make sure your NySQL database is up and running.
+Make sure your MySQL database is up and running.
 Start the backend Express API service as described in its reporitory.
 
 ## Step 3:
 Start this microservice by running:
 
 ```
-npm run dev
+npm run start
 ```
 ## Step 4:
-Point your webbrowser to `http://localhost:8081/` and observe the web app.
+Point your webbrowser to `http://localhost:5173/` and observe the web app.
 
 ## Step 5:
 Containerize the microservice using Docker.
